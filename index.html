@@ -22,6 +22,8 @@
   .intro { margin: 0 0 32px; max-width: 60ch; font-size: 16px; line-height: 1.5; text-wrap: pretty; }
   h1 a { color: inherit; text-decoration-thickness: 2px; text-underline-offset: 5px; }
   h2 { margin: 0 0 12px; font-size: 18px; }
+  footer { font-size: 14px; }
+  footer a { color: inherit; }
   section { margin-bottom: 48px; container-type: inline-size; }
 
   /* The board is drawn on an 800 x 370 grid; --px is one grid unit, so it scales with the page. */
@@ -85,6 +87,7 @@
 <p class="intro">How hard each key would work if you typed out today’s featured Wikipedia article on three keyboard layouts. Red keys are pressed the most, blue the least.</p>
 <h1 id="article">Loading today’s featured article…</h1>
 <main id="boards"></main>
+<footer>Thanks to <a href="https://www.patrick-wied.at/static/heatmapjs/">heatmap.js</a></footer>
 
 <script>
 // Each row lists its keys left to right; `shift` lists the same keys' shifted characters.
